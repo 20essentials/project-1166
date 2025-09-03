@@ -1,0 +1,38 @@
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  font-size: 20px;
+  height: 300vh;
+}
+
+canvas#gooey-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 100%;
+  pointer-events: none;
+}
+
+.lil-gui {
+  --width: 350px;
+  max-width: 90%;
+  --widget-height: 20px;
+  font-size: 15px;
+  --input-font-size: 15px;
+  --padding: 10px;
+  --spacing: 10px;
+  --slider-knob-width: 5px;
+  --background-color: rgba(5, 0, 15, 0.8);
+  --widget-color: rgba(255, 255, 255, 0.3);
+  --focus-color: rgba(255, 255, 255, 0.4);
+  --hover-color: rgba(255, 255, 255, 0.5);
+
+  --font-family: monospace;
+}
+
+.lil-gui.autoPlace {
+  z-index: 1;
+}
